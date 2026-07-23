@@ -1,0 +1,12 @@
+/* Custom styles can go here if needed. 
+Most of the styling is handled by Tailwind CSS in the HTML file. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
